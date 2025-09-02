@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\EventTicketing.Application\EventTicketing.Application.csproj" />
+    <ProjectReference Include="..\EventTicketing.Infrastructure\EventTicketing.Infrastructure.csproj" />
+    <ProjectReference Include="..\EventTicketing.Domain\EventTicketing.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>206d067f-e38a-4b01-af1d-5d06c6849586</UserSecretsId>
+  </PropertyGroup>
+
+</Project>

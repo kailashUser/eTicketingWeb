@@ -1,0 +1,26 @@
+# Build
+bin/
+obj/
+**/Debug/
+**/Release/
+*.user
+*.suo
+*.userprefs
+
+# VS/OS
+.vs/
+*.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Secrets (use User Secrets instead)
+*/appsettings.*.local.json
+*.Secret.json
+
+# Logs
+*.log
+logs/
